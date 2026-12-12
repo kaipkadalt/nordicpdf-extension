@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "NordicPDF – Free PDF Tools",
+  "short_name": "NordicPDF",
+  "version": "1.0.0",
+  "description": "Quick access to 28 free PDF tools: merge, split, compress, convert, sign and protect PDF files. Works in 15 languages.",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "64": "icons/64.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "NordicPDF",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "type": "module"
+  },
+  "permissions": [
+    "contextMenus"
+  ],
+  "homepage_url": "https://www.nordicpdf.com/",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "nordicpdf@nordicpdf.com",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "142.0"
+    }
+  }
+}
